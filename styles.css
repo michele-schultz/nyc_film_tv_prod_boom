@@ -23,8 +23,8 @@ You will find this is far easier than the opposite task of using CSS to cram you
 
 body,
 html {
-    /* Sets default font-size to 16px, ensuring 1em = 16px; */
-    font-size: 16px;
+    /* Sets default font-size to 12px, ensuring 1em = 12px; */
+    font-size: 12px;
     font-family: 'Bitter', serif;
     /* font-family: 'Petrona', serif; */
     /* font-family: 'Cormorant', serif; */
@@ -32,7 +32,7 @@ html {
 
 /* responsive images */
 img {
-    width: 100%;
+    width: 50%;
 }
 
 h1 {
@@ -40,7 +40,7 @@ h1 {
 }
 
 h2{ 
-font-size: 1.5em;
+font-size: 12em;
 color: gray;
    }
 .byline {
@@ -55,7 +55,7 @@ color: gray;
     }
 h5 {
     text-align: center;
-    font-size: 2em;
+    font-size: 12em;
     color: gray;
     padding-right: 10px;
     padding-left: 10px;
@@ -63,7 +63,7 @@ h5 {
 
 h6 {
     text-transform: uppercase;
-    font-size: 1.3em;
+    font-size: 12em;
     text-align: center;
 }
 
@@ -80,17 +80,17 @@ hr {
 
 .container,
 .icon-container {
-    width: 80%;
+    width: 50%;
     margin: 0 auto;
     padding: 10px;
 }
 figure {
-    width: 100%;
+    width: 50%;
     margin: 0 auto;
 }
 
 .main_img {
-    width: 100%;
+    width: 50%;
 }
 
 .head-photo {
@@ -101,7 +101,7 @@ figure {
 
 .icon-container img {
     display: block;
-    max-width: 300px;
+    max-width: 50px;
     margin: auto;
 }
 
@@ -123,12 +123,12 @@ figure {
 /*********************************************************************
   YOUR TABLET/DESKTOP STYLES GO HERE
 *********************************************************************/
-@media(min-width: 681px) {
+@media(min-width: 50px) {
 
     /* Any adjustments for tablets and larger go here.
     Note these styles will be applied to anything 681px or larger -- so tablet AND desktop */
     p.intro {
-        max-width: 65%,
+        max-width: 50%,
     }
 
    
@@ -151,22 +151,22 @@ figure {
 
     .graphic-text {
         padding: 10px;
-        /* width: 500px; */
+        /* width: 100px; */
     }
 }
 
 /*********************************************************************
   YOUR DESKTOP-ONLY STYLES GO HERE
 *********************************************************************/
-@media(min-width: 900px) {
+@media(min-width: 100px) {
 
     /* Any adjustments for desktop and larger go here.
     Note these styles will be applied to anything 729px or larger -- so desktop */
     .container {
-        max-width: 600px;
+        max-width: 400px;
     }
 
     figure {
-        max-width: 700px;
+        max-width: 400px;
     }
 }
